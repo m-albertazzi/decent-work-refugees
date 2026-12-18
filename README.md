@@ -1,7 +1,7 @@
 # Course Hub: Access to decent work for refugees and other forcibly displaced persons
 
 Participant Course Hub for the ITCILO online course (A9720020), 2027 edition, 10 May to 18 June 2027.
-Static site, no build step, no external scripts: `index.html` (the hub) and `simulation.html` (the simulation *The Right to Work*).
+Static site, no build step, no external scripts: `index.html` (the hub) and `simulation.html` (the simulation *Work Within Reach*).
 
 Status: **skeleton draft**. Dates and activity code come from the ITCILO course page; content comes from the course handbook, Modules 1 to 4 (2026 edition). There is no 2027 agenda or group case study brief yet, so every item still to be supplied is shown on the page as a highlighted placeholder.
 
